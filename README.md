@@ -1,103 +1,142 @@
-# Fashion Retail Data Analysis Using SQL
+# Global Fashion Retail Data Analysis using MySQL
 
 ## 📌 Project Overview
 
-This project focuses on analyzing a Global Fashion Retail dataset using **MySQL**. The main objective is to clean, organize, and analyze retail business data to identify meaningful patterns and generate actionable business insights.
+This project focuses on analyzing a Global Fashion Retail dataset using **MySQL**. The main objective is to clean, organize, and analyze retail business data to identify sales trends, customer behavior, product performance, and store performance.
 
-The project covers database creation, data cleaning, SQL querying, and business analysis.
+The project involves database creation, data importing, data cleaning, SQL querying, and extracting meaningful business insights to support data-driven decision-making.
 
-## 🛠️ Tools & Technologies
-- MySQL
-- MySQL Workbench
-- SQL
+## 🎯 Project Objectives
 
-## 📂 Database Structure
+- Design and manage a relational database.
+- Import and clean raw retail data.
+- Identify and handle missing values and duplicate records.
+- Establish relationships between tables using primary and foreign keys.
+- Perform SQL queries to analyze retail business performance.
+- Extract insights and provide business recommendations.
 
-The project consists of six main tables:
+## 🗄️ Database Structure
+
+The database contains six tables:
 
 | Table Name | Description |
 |---|---|
-| Customers | Customer information |
-| Stores | Retail store details |
-| Employees | Employee information |
-| Products | Product details |
-| Discounts | Discount information |
-| Transactions | Retail transaction records |
+| `customers` | Customer details |
+| `stores` | Store information |
+| `products` | Product details |
+| `employees` | Employee information |
+| `discounts` | Discount details |
+| `transactions` | Sales transaction records |
 
-## 🧹 Data Cleaning & Preparation
+**Database Name:** `global_fashion_retail`
 
-- Identified and handled missing values.
-- Checked for duplicate records.
-- Standardized inconsistent data.
-- Checked data formats and data types.
-- Created primary keys and foreign key relationships.
-- Maintained data integrity across tables.
+The tables are connected using primary keys and foreign keys to maintain relationships and data integrity. The `transactions` table uses a composite primary key consisting of `invoice_id` and `line`.
+
+## 🧹 Data Cleaning
+
+Performed data cleaning and validation across all six tables.
+
+Key activities included:
+
+- Identifying and handling NULL and missing values.
+- Checking duplicate records.
+- Removing unwanted spaces using `TRIM()`.
+- Replacing missing or empty values with appropriate labels such as `Unknown` and `Not Applicable`.
+- Validating email addresses and contact details.
+- Checking invalid dates and numerical values.
+- Validating discount percentages and transaction details.
+- Checking primary key and foreign key relationships.
+- Standardizing date formats and other inconsistent values.
 
 ## 🔍 SQL Concepts Used
 
+**Database Management**
+- CREATE DATABASE and USE
+- CREATE TABLE
+- ALTER TABLE
+- SHOW TABLES and DESCRIBE
+- Primary Keys and Foreign Keys
+- Composite Primary Keys
+
+**Data Import and Cleaning**
+- LOAD DATA LOCAL INFILE
+- Handling NULL Values
+- Identifying Duplicate Records
+- UPDATE
+- TRIM()
+- Data Type and Data Quality Validation
+
 **Basic SQL**
-- SELECT
+- SELECT and DISTINCT
 - WHERE
 - ORDER BY
-- DISTINCT
 - LIMIT
+- Aggregate Functions: COUNT(), SUM(), AVG(), MIN(), MAX()
 
 **Intermediate SQL**
-- GROUP BY
-- HAVING
-- Aggregate Functions
+- GROUP BY and HAVING
 - INNER JOIN
 - LEFT JOIN
 - Subqueries
+- CASE Statements
+- COALESCE()
+- UNION ALL
 
 **Advanced SQL**
-- Common Table Expressions (CTEs)
-- Window Functions
-- Ranking Functions
-- CASE Statements
+- Conditional Aggregation
+- Date Functions: YEAR(), MONTH(), MONTHNAME(), CURDATE()
+- String Functions: TRIM(), STR_TO_DATE()
+- Pattern Matching: LIKE and REGEXP
 
-## 📊 Analysis & Business Objectives
+## 📊 Business Analysis
 
-The project explores:
+The following business questions were explored using SQL:
 
-- Customer purchasing behaviour.
-- Product and category performance.
-- Store performance.
-- Employee-related information.
-- Sales and transaction trends.
-- Discount-related patterns.
+1. What are the total revenue, quantity sold, and number of invoices?
+2. Which product categories and subcategories generate the highest revenue?
+3. Which countries and cities have the highest sales?
+4. Who are the top 10 customers based on purchase amount?
+5. Which product colors and sizes are most popular?
+6. What are the monthly sales trends?
+7. How do employees perform in terms of sales?
+8. Which payment methods are most commonly used?
+9. How are discounts distributed across product categories and subcategories?
+10. Is there a relationship between store employee count and sales performance?
 
-## 💡 Key Insights
+## 💡 Key Findings
 
-The analysis aims to identify:
-- Customer purchasing patterns.
-- Best-performing product categories.
-- Store-level performance differences.
-- Sales trends and discount patterns.
-- Opportunities to improve retail business performance.
+- The dataset contains 35 stores across different countries.
+- Only three stores showed sales in the analyzed transaction data: New York, Los Angeles, and Chicago.
+- These three stores generated a combined revenue of **$49,082,348.98 USD**.
+- New York contributed approximately 45.8% of the combined revenue.
+- Los Angeles contributed approximately 43.6%.
+- Chicago contributed approximately 10.5%.
+- New York and Los Angeles generated the majority of the sales among these three stores.
 
-## 🎯 Business Recommendations
+## 💼 Business Recommendations
 
-Based on the analysis, the project aims to provide recommendations to:
-- Improve customer engagement.
-- Focus on high-performing products.
-- Optimize discount strategies.
-- Improve store-level performance.
-- Support data-driven business decisions.
+- Investigate why the remaining stores have no recorded sales in the analyzed data.
+- Study the sales strategies of New York and Los Angeles to identify successful practices.
+- Explore opportunities to improve sales performance in Chicago.
+- Review employee allocation based on store performance.
+- Monitor monthly sales trends to support better business planning.
+- Improve product and inventory strategies based on popular colors, sizes, and categories.
+- Focus on customer retention and effective discount strategies.
+- Monitor payment method preferences to improve customer convenience.
 
-## 📁 Project Files
+## 🛠️ Tools and Technologies
 
-- `create_tables.sql` – Database and table creation.
-- `data_cleaning.sql` – Data cleaning and preparation.
-- `analysis_queries.sql` – SQL analysis queries.
-- `README.md` – Project documentation.
+- **Database:** MySQL
+- **SQL Environment:** MySQL Workbench
+- **Dataset:** Global Fashion Retail Stores Dataset – Kaggle
 
-## 📚 Dataset
-
-**Dataset:** Global Fashion Retail Stores Dataset (Kaggle)
+## 📚 Dataset Source
+Dataset: Global Fashion Retail Stores Dataset (Kaggle)
 
 ## 👩‍💻 Author
 
 **Hasna NM**
 
-Aspiring Data Analyst | Excel | SQL | Power BI | Tableau
+---
+
+*This project helped me strengthen my SQL skills through practical database management, data cleaning, querying, and business analysis.*
